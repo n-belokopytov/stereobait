@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 41" fill="#fff7eb" aria-labelledby="name">
+<title id="name">StereoBait</title>
+<path fill="#ff1360" d="M0 5h46l-2 6H7zm12 10h30l-2 6H19zm12 10h15l-2 6h-6zM330 5h42l-7 6h-37zm-3 10h33l-7 6h-28zm-4 10h25l-7 6h-20z"/>
+<g transform="translate(54 4) skewX(-19) scale(.91 1)" fill-rule="evenodd">
+<path d="M1 22h9v3h12v-5H5l-4-4V5l5-5h25v9h-9V7H10v5h17l4 4v11l-5 5H1z"/>
+<path d="M34 0h29v8H53v24h-9V8H34zM66 0h26v7H75v5h15v7H75v6h17v7H66z"/>
+<path d="M96 0h25l5 5v11l-5 5 6 11h-11l-6-10h-5v10h-9zm9 7v8h12V7z"/>
+<path d="M130 0h26v7h-17v5h15v7h-15v6h17v7h-26zM165 0h21l5 5v22l-5 5h-21l-5-5V5zm4 8v16h13V8z"/>
+<path d="M195 0h26l4 4v9l-3 3 3 3v9l-4 4h-26zm9 7v6h12V7zm0 12v6h12v-6z"/>
+<path d="M227 32l9-32h16l9 32h-10l-1.6-6h-11l-1.5 6zm13-13h8l-3-12h-2zM264 0h9v32h-9zM276 0h29v8h-10v24h-9V8h-10z" transform="translate(25 0) scale(.89 1)"/>
+</g></svg>
